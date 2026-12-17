@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inside our project to curb stop-and-go traffic</title>
+    <meta name="description" content="Stop-and-go traffic is bad for drivers and air quality. Here, a software engineer breaks down what we're doing to help more than 100 cities keep traffic fl">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua66/artikel/inside-our-project-to-curb-stop-and-go-traffic-10888.html">
+    <meta property="og:title" content="Inside our project to curb stop-and-go traffic">
+    <meta property="og:description" content="Stop-and-go traffic is bad for drivers and air quality. Here, a software engineer breaks down what we're doing to help more than 100 cities keep traffic fl">
+    <meta property="og:image" content="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/green-light-thumb-a-luminous-live-2784x1566.width-1300.jpg">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua66/artikel/inside-our-project-to-curb-stop-and-go-traffic-10888.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Inside our project to curb stop-and-go traffic", "image": ["https://storage.googleapis.com/gweb-uniblog-publish-prod/images/green-light-thumb-a-luminous-live-2784x1566.width-1300.jpg"], "datePublished": "2026-12-17", "dateModified": "2026-12-17T22:23:09.803372", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua66/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua66/artikel/inside-our-project-to-curb-stop-and-go-traffic-10888.html"}}</script>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center;">
+                <span class="cat-badge">General</span>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Inside our project to curb stop-and-go traffic</h1>
+        <div class="meta-line">🌐 Source: <strong>Blog</strong> &bull; 📅 17 Dec 2026 &bull; ⏱️ 4 min read (814 words, 📚 Deep Dive)</div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Stop-and-go traffic is bad for drivers and air quality.</li><li style='margin-bottom:6px;'>It has been revealed that our Green Light project uses Google Maps trends and AI to help cities optimize traffic lights and reduce stop-and-go congestion without new hardware.</li><li style='margin-bottom:6px;'>Since launching in 2021, our Green Light research project has curbed air pollution across more than 100 cities worldwide by helping to reduce traffic congestion and the carbon emissions that come with it.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-10888"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-10888"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-10888"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img alt="Inside our project to curb stop-and-go traffic" loading="lazy" src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/green-light-thumb-a-luminous-live-2784x1566.width-1300.jpg" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-10888">Stop-and-go traffic is bad for drivers and air quality. Here, a software engineer breaks down what we're doing to help more than 100 cities keep traffic flowing.</p>
+<p>It has been revealed that our Green Light project uses Google Maps trends and AI to help cities optimize traffic lights and reduce stop-and-go congestion without new hardware. Active in over 100 cities globally, these adjustments reduce vehicle stops by up to 30% and lower emissions by up to 10% at intersections. Read our interview with engineer Shai Ferster to learn how we're making city commutes cleaner and faster.</p>
+<p>Since launching in 2021, our Green Light research project has curbed air pollution across more than 100 cities worldwide by helping to reduce traffic congestion and the carbon emissions that come with it.</p>
+<p>In our latest installment of the Ask a Scientist series, we sat down with software engineer Shai Ferster to talk about Green Light and how we’re helping cities build more efficient traffic systems without the need for newly introduced infrastructure.</p>
+<p>News from Google (NFG): What do you do at Google?</p>
+<p>Shai Ferster (SF): I’m a software engineer in Google Research, where I work on data tools enabled by AI that make it easier to get around cities. A lot of my work centers on understanding traffic dynamics: how vehicles move through cities, where bottlenecks form, and how we can use data to make urban transportation smarter and more efficient.</p>
+<p>NFG: Why does Google care about traffic?</p>
+<p>SF: Pollution is significantly higher at city intersections than on open roads due in large part to stop-and-go traffic.</p>
+<p>Every time a car brakes for a red light, idles, and then speeds up again, it burns extra fuel and produces more emissions. That means the timing of traffic lights directly affects a city's carbon footprint. Improving that traffic light timing is an important way for cities to cut emissions, but most cities don't have the resources or tools to do it.</p>
+<p>According to recent reports, the challenge for cities has always been improving traffic flow while maintaining safety, and doing it without expensive infrastructure upgrades or disruptive construction. After all, the only thing worse than bad traffic is adding more traffic in the name of fixing it. That's where we knew AI could help.</p>
+<p id="sec-mid-10888">NFG: Why is it so hard to improve the flow of traffic?</p>
+<p>According to recent reports, SF: Traditionally, optimizing traffic signal timing meant either installing expensive latest hardware or manually counting vehicles. That’s as tedious as it sounds. It involves someone standing at an intersection to count passing cars, trucks, and buses. It’s not a good use of city traffic engineers’ time, so many cities rely on static or outdated signal looks. As driving patterns change and traffic volume spikes throughout the day, this old data struggles to keep up.</p>
+<p>NFG: How does Green Light help?</p>
+<p>Recent findings suggest that SF: We realized that we could help cities tackle traffic using anonymized, aggregated driving trends from Google Maps around the world. Green Light combines this data with AI to model how traffic flows through city intersections and find ways to improve traffic signal timing.</p>
+<p>According to recent reports, this might mean shortening red lights when traffic is quieter or synchronizing lights so that drivers can catch more green lights in a row. We call this a "green wave." We then share these recommendations with city traffic engineers who can implement the suggestions that make sense to them.</p>
+<p>NFG: What does it take for a city to act on these recommendations?</p>
+<p>In a recent development, SF: That's one of the most exciting parts of Green Light — it requires zero additional infrastructure. It works entirely within a city's existing traffic systems. We give city traffic engineers a dashboard with our model’s recommendations, which can be implemented in as little as five minutes.</p>
+<p>Green Light is active in over 100 cities globally — from Boston and Rio de Janeiro to Bangkok and Vilnius. By optimizing these intersections, we reduce congestion, save fuel, and lower emissions for up to 57 million vehicle crossings each day. Our results show up to a 30% reduction in vehicle stops and up to a 10% reduction in emissions at optimized intersections.</p>
+<p>NFG: What’s next for Green Light?</p>
+<p>Sources indicate that SF: We want to get more information in the hands of traffic engineers to help them have a bigger impact across their cities. Our long-term goal is to help them forecast the effect of a change before they make it.</p>
+<p id="sec-end-10888">Ultimately, we want every city to benefit from this technology, and we encourage city engineers interested in implementing Green Light to get in touch. So, the next time you catch a stretch of green lights on your commute, AI may have played a part in making your journey smoother and the air a little cleaner along the way.</p>
+<p style="margin-top: 25px;">
+<a href="https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="samsung-galaxy-s27-pro-camera-leak-reveals-a-thick-bump-that-stil-10908.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10908. Samsung Galaxy S27 Pro camera leak reveals a thick bump that still won't stop desk wobble
+        </a>
+        
+        <a href="latest-update-heres-how-we-help-cities-time-traffic-lights-to-cut-10872.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10872. Latest Update: Here’s how we help cities time traffic lights to cut emissions.
+        </a>
+        
+        <a href="after-starting-a-weight-loss-drug-a-man-couldnt-stop-vomiting-the-10791.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10791. After Starting a Weight Loss Drug, a Man Couldn’t Stop Vomiting. Then He Fell Into a Coma and Died
+        </a>
+        
+        <a href="tiktok-fined-19bn-and-told-to-stop-addictive-features-10694.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #10694. TikTok fined €1.9bn and told to stop 'addictive features'
+        </a>
+        
+    </div>
+    
+    </div>
+</body>
+</html>
