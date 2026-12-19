@@ -4,8 +4,20 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua66/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 04:23:12 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:22:57 -0000</lastBuildDate>
     
+            <item>
+                <title>Industry News: Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing</title>
+                <link>https://railfansday.github.io/artikelsemua66/artikel/industry-news-apples-85-billion-micron-deal-will-bring-a-first-to-11411.html</link>
+                <guid>https://railfansday.github.io/artikelsemua66/artikel/industry-news-apples-85-billion-micron-deal-will-bring-a-first-to-11411.html</guid>
+                <description>Apple and Micron have unveiled plans to develop US-made memory for Apple’s own 5G modems. The deal includes roughly $8.5 billion in financial commitments covering purchases of memory from Micron’s plant in Manassas, Virginia. Apple started replacing Qualcomm modems in the iPhone ...</description>
+            </item>
+            <item>
+                <title>Breaking: The key questions US Commerce Secretary Lutnick could face over Nvidia scandal</title>
+                <link>https://railfansday.github.io/artikelsemua66/artikel/breaking-the-key-questions-us-commerce-secretary-lutnick-could-fa-11383.html</link>
+                <guid>https://railfansday.github.io/artikelsemua66/artikel/breaking-the-key-questions-us-commerce-secretary-lutnick-could-fa-11383.html</guid>
+                <description>US Commerce Secretary Howard Lutnick will head to Capitol Hill on Thursday for what is expected to be a gruelling hearing on his department's potentially significant role in the ongoing Nvidia scandal. Lutnick's hearing before the Senate's banking committee comes after Nvidia chi...</description>
+            </item>
             <item>
                 <title>A fresh NVIDIA Shield TV could be coming soon</title>
                 <link>https://railfansday.github.io/artikelsemua66/artikel/a-fresh-nvidia-shield-tv-could-be-coming-soon-11344.html</link>
@@ -83,18 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemua66/artikel/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next--10843.html</link>
                 <guid>https://railfansday.github.io/artikelsemua66/artikel/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next--10843.html</guid>
                 <description>Nvidia Chairman Harvey Jones has been asked to testify publicly in January about allegations that the company’s advanced AI chips were smuggled into China. Senator Tim Scott, the Republican chair of the Senate Banking Committee, and Senator Elizabeth Warren, the Democratic rankin...</description>
-            </item>
-            <item>
-                <title>California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M</title>
-                <link>https://railfansday.github.io/artikelsemua66/artikel/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-c-10820.html</link>
-                <guid>https://railfansday.github.io/artikelsemua66/artikel/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-c-10820.html</guid>
-                <description>At a time when highway thieves are increasingly targeting trucks carrying expensive data center equipment, California cops confirmed that they’ve recovered one of the largest thefts yet: a haul of Nvidia chips valued around $200 million. In a post on X, the Fontana Police Departm...</description>
-            </item>
-            <item>
-                <title>Breaking: Mistral previews Mistral 5, two open-weight models built with Nvidia</title>
-                <link>https://railfansday.github.io/artikelsemua66/artikel/breaking-mistral-previews-mistral-5-two-open-weight-models-built--10816.html</link>
-                <guid>https://railfansday.github.io/artikelsemua66/artikel/breaking-mistral-previews-mistral-5-two-open-weight-models-built--10816.html</guid>
-                <description>French AI company Mistral released two new models today, Mistral 5 Nano and Mistral 5 Flash, as open-weight previews developed with Nvidia. The pair opens the tech giant’s fifth model generation and is built to match far larger rivals at a fraction of the running cost. Nano carri...</description>
             </item>
 </channel>
 </rss>
